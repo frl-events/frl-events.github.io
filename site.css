@@ -426,6 +426,12 @@ dd {
   text-transform: uppercase;
 }
 
+.event-card-secondary h2 {
+  max-width: none;
+  font-size: 32px;
+  text-transform: uppercase;
+}
+
 .event-card-secondary p {
   margin-bottom: 0;
 }
