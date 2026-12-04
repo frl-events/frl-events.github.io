@@ -8,7 +8,6 @@ FRL Events is an Atlanta nightlife collective putting on queer, alt, and furry c
 - Club MAUL evergreen page: https://frl.events/club-maul/
 - About and FAQ: https://frl.events/about/
 - Past events archive: https://frl.events/past-events/
-- Rolling DJ and media applications: https://frl.events/dj-media-apps/
 - Volunteer/community access program: https://frl.events/volunteer-with-us/
 
 ## Current public status
@@ -41,5 +40,3 @@ Archived Internet Animal events:
 
 Archived Peach Fuzz events:
 - Peach Fuzz, Sat Oct 10: poster only; no photodump planned
-
-Use https://frl.events/dj-media-apps/ for year-round DJ and media application information. Submit a separate application for each event, such as Club MAUL or Internet Animal. DJs should submit demos representative of what they intend to play at that event; different events will likely call for different demos. Media applications cover photography, video, and art, including posters, illustration, and graphic design. Submit no more than once every six months for the same event and application type; different events can be applied for in the same period. A submission can be considered for future dates of its selected event.
