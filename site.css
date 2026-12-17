@@ -762,6 +762,18 @@ dd {
   padding: 8px 16px;
 }
 
+.atlunleashed-iglink-page .iglink-poster-stage {
+  width: min(100vw, calc(100svh * 4 / 5));
+  height: min(100svh, calc(100vw * 5 / 4));
+}
+
+.atlunleashed-iglink-page .iglink-poster-stage .iglink-button {
+  top: 88%;
+  width: min(240px, calc(100% - 32px));
+  min-height: 44px;
+  padding: 8px 16px;
+}
+
 .event-layout {
   display: grid;
   grid-template-columns: minmax(270px, .72fr) minmax(0, 1fr);
